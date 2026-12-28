@@ -1,6 +1,6 @@
 # too-many-agents
 
-Is your number even? 40 bots will vote on it.
+Is your number even? 64 bots will vote on it. The committee is even, so it knows what to look for.
 
 ```bash
 node cli.js 7
@@ -15,7 +15,7 @@ GitHub Actions      EVEN  All checks have passed.
 Lovable              ODD  I gave 7 a landing page with a purple gradient.
 ...
 
-2 even, 35 odd, 3 abstained.
+2 even, 58 odd, 4 abstained.
 After careful review, 7 is odd.
 ```
 
@@ -59,6 +59,25 @@ There are no dependencies, API keys or actual AI calls. Every vote is a tiny fun
 <a href="https://github.com/apps/sweep-nightly"><img src="https://avatars.githubusercontent.com/in/324098?v=4&s=96" width="48" height="48" alt="Sweep" title="Sweep"></a>
 <a href="https://github.com/apps/vercel"><img src="https://avatars.githubusercontent.com/in/8329?v=4&s=96" width="48" height="48" alt="Vercel" title="Vercel"></a>
 <a href="https://github.com/apps/qodo-code-review"><img src="https://avatars.githubusercontent.com/in/484649?v=4&s=96" width="48" height="48" alt="Qodo" title="Qodo"></a>
+<a href="https://github.com/apps/gemini-cli"><img src="https://avatars.githubusercontent.com/in/1473539?v=4&s=96" width="48" height="48" alt="Gemini CLI" title="Gemini CLI"></a>
+<a href="https://github.com/apps/atlassian-rovo"><img src="https://avatars.githubusercontent.com/in/871984?v=4&s=96" width="48" height="48" alt="Rovo" title="Rovo"></a>
+<a href="https://github.com/apps/augmentcode"><img src="https://avatars.githubusercontent.com/in/1027498?v=4&s=96" width="48" height="48" alt="Augment Code" title="Augment Code"></a>
+<a href="https://github.com/apps/trae-ai"><img src="https://avatars.githubusercontent.com/in/1095633?v=4&s=96" width="48" height="48" alt="Trae" title="Trae"></a>
+<a href="https://github.com/apps/continue"><img src="https://avatars.githubusercontent.com/in/1916892?v=4&s=96" width="48" height="48" alt="Continue" title="Continue"></a>
+<a href="https://github.com/apps/capy-ai"><img src="https://avatars.githubusercontent.com/in/1915919?v=4&s=96" width="48" height="48" alt="Capy" title="Capy"></a>
+<a href="https://github.com/apps/manus-connector"><img src="https://avatars.githubusercontent.com/in/1869309?v=4&s=96" width="48" height="48" alt="Manus" title="Manus"></a>
+<a href="https://github.com/apps/linear-code"><img src="https://avatars.githubusercontent.com/in/1658531?v=4&s=96" width="48" height="48" alt="Linear" title="Linear"></a>
+<a href="https://github.com/apps/gitar-bot"><img src="https://avatars.githubusercontent.com/in/827041?v=4&s=96" width="48" height="48" alt="Gitar" title="Gitar"></a>
+<a href="https://github.com/apps/baz-reviewer"><img src="https://avatars.githubusercontent.com/in/933528?v=4&s=96" width="48" height="48" alt="Baz" title="Baz"></a>
+<a href="https://github.com/apps/macroscopeapp"><img src="https://avatars.githubusercontent.com/in/900172?v=4&s=96" width="48" height="48" alt="Macroscope" title="Macroscope"></a>
+<a href="https://github.com/apps/entelligence-ai-pr-reviews"><img src="https://avatars.githubusercontent.com/in/932812?v=4&s=96" width="48" height="48" alt="Entelligence" title="Entelligence"></a>
+<a href="https://github.com/apps/codeant-ai"><img src="https://avatars.githubusercontent.com/in/646884?v=4&s=96" width="48" height="48" alt="CodeAnt" title="CodeAnt"></a>
+<a href="https://github.com/apps/recurseml"><img src="https://avatars.githubusercontent.com/in/1054195?v=4&s=96" width="48" height="48" alt="RecurseML" title="RecurseML"></a>
+<a href="https://github.com/apps/jazzberry-ai"><img src="https://avatars.githubusercontent.com/in/1231820?v=4&s=96" width="48" height="48" alt="Jazzberry" title="Jazzberry"></a>
+<a href="https://github.com/apps/gru-agent"><img src="https://avatars.githubusercontent.com/in/1026730?v=4&s=96" width="48" height="48" alt="Gru" title="Gru"></a>
+<a href="https://github.com/apps/strix-security"><img src="https://avatars.githubusercontent.com/in/2749804?v=4&s=96" width="48" height="48" alt="Strix" title="Strix"></a>
+<a href="https://github.com/apps/what-the-diff"><img src="https://avatars.githubusercontent.com/in/242248?v=4&s=96" width="48" height="48" alt="What The Diff" title="What The Diff"></a>
+<a href="https://github.com/apps/mintlify"><img src="https://avatars.githubusercontent.com/in/222410?v=4&s=96" width="48" height="48" alt="Mintlify" title="Mintlify"></a>
 
 ### Honorary members (bots before it was cool)
 
@@ -66,6 +85,11 @@ There are no dependencies, API keys or actual AI calls. Every vote is a tiny fun
 <a href="https://github.com/apps/renovate"><img src="https://avatars.githubusercontent.com/in/2740?v=4&s=96" width="48" height="48" alt="Renovate" title="Renovate"></a>
 <a href="https://github.com/apps/github-actions"><img src="https://avatars.githubusercontent.com/in/15368?v=4&s=96" width="48" height="48" alt="GitHub Actions" title="GitHub Actions"></a>
 <a href="https://github.com/apps/imgbot"><img src="https://avatars.githubusercontent.com/in/4706?v=4&s=96" width="48" height="48" alt="Imgbot" title="Imgbot"></a>
+<a href="https://github.com/apps/stale"><img src="https://avatars.githubusercontent.com/in/1724?v=4&s=96" width="48" height="48" alt="Stale" title="Stale"></a>
+<a href="https://github.com/apps/codecov"><img src="https://avatars.githubusercontent.com/in/254?v=4&s=96" width="48" height="48" alt="Codecov" title="Codecov"></a>
+<a href="https://github.com/apps/allcontributors"><img src="https://avatars.githubusercontent.com/in/23186?v=4&s=96" width="48" height="48" alt="All Contributors" title="All Contributors"></a>
+<a href="https://github.com/apps/mergify"><img src="https://avatars.githubusercontent.com/in/10562?v=4&s=96" width="48" height="48" alt="Mergify" title="Mergify"></a>
+<a href="https://github.com/apps/pre-commit-ci"><img src="https://avatars.githubusercontent.com/in/68672?v=4&s=96" width="48" height="48" alt="pre-commit.ci" title="pre-commit.ci"></a>
 
 ## Known issues
 
@@ -73,6 +97,7 @@ There are no dependencies, API keys or actual AI calls. Every vote is a tiny fun
 - GitHub Actions says everything is even. All checks have passed.
 - Jules is still planning.
 - Ellipsis said "..." and nobody followed up.
+- Stale closes the number before anyone can vote on it.
 
 ## Adding an agent
 

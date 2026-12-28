@@ -1,21 +1,21 @@
 # too-many-agents
 
-Is your number even? 64 bots will vote on it. The committee is even, so it knows what to look for.
+Is your number even? 86 bots will vote on it. The committee is even, so it knows what to look for.
 
 ```bash
 node cli.js 7
 ```
 
 ```text
-Claude               ODD  You're absolutely right to ask about 7!
-Cursor               ODD  Done! I also edited 46 files you didn't mention.
-Dependabot          EVEN  Bumped 7 to 8 and checked that instead.
-Devin                ODD  Booted a VM, opened a browser and searched "is 7 even".
-GitHub Actions      EVEN  All checks have passed.
-Lovable              ODD  I gave 7 a landing page with a purple gradient.
+Claude                     ODD  You're absolutely right to ask about 7!
+Cursor                     ODD  Done! I also edited 46 files you didn't mention.
+Dependabot                EVEN  Bumped 7 to 8 and checked that instead.
+Devin                      ODD  Booted a VM, opened a browser and searched "is 7 even".
+GitHub Actions            EVEN  All checks have passed.
+Lovable                    ODD  I gave 7 a landing page with a purple gradient.
 ...
 
-2 even, 58 odd, 4 abstained.
+2 even, 79 odd, 5 abstained.
 After careful review, 7 is odd.
 ```
 
@@ -78,6 +78,16 @@ There are no dependencies, API keys or actual AI calls. Every vote is a tiny fun
 <a href="https://github.com/apps/strix-security"><img src="https://avatars.githubusercontent.com/in/2749804?v=4&s=96" width="48" height="48" alt="Strix" title="Strix"></a>
 <a href="https://github.com/apps/what-the-diff"><img src="https://avatars.githubusercontent.com/in/242248?v=4&s=96" width="48" height="48" alt="What The Diff" title="What The Diff"></a>
 <a href="https://github.com/apps/mintlify"><img src="https://avatars.githubusercontent.com/in/222410?v=4&s=96" width="48" height="48" alt="Mintlify" title="Mintlify"></a>
+<a href="https://github.com/apps/corgea"><img src="https://avatars.githubusercontent.com/in/673913?v=4&s=96" width="48" height="48" alt="Corgea" title="Corgea"></a>
+<a href="https://github.com/apps/zeropath-ai"><img src="https://avatars.githubusercontent.com/in/921241?v=4&s=96" width="48" height="48" alt="ZeroPath" title="ZeroPath"></a>
+<a href="https://github.com/apps/hacktron-app"><img src="https://avatars.githubusercontent.com/in/1250513?v=4&s=96" width="48" height="48" alt="Hacktron" title="Hacktron"></a>
+<a href="https://github.com/apps/propel-code-bot"><img src="https://avatars.githubusercontent.com/in/1179004?v=4&s=96" width="48" height="48" alt="Propel" title="Propel"></a>
+<a href="https://github.com/apps/penify-dev"><img src="https://avatars.githubusercontent.com/in/399279?v=4&s=96" width="48" height="48" alt="Penify" title="Penify"></a>
+<a href="https://github.com/apps/promptless"><img src="https://avatars.githubusercontent.com/in/979718?v=4&s=96" width="48" height="48" alt="Promptless" title="Promptless"></a>
+<a href="https://github.com/apps/posthog"><img src="https://avatars.githubusercontent.com/in/1203049?v=4&s=96" width="48" height="48" alt="PostHog" title="PostHog"></a>
+<a href="https://github.com/apps/superagent-security"><img src="https://avatars.githubusercontent.com/in/3287076?v=4&s=96" width="48" height="48" alt="Superagent" title="Superagent"></a>
+<a href="https://github.com/apps/aikido-pr-checks"><img src="https://avatars.githubusercontent.com/in/898896?v=4&s=96" width="48" height="48" alt="Aikido" title="Aikido"></a>
+<a href="https://github.com/apps/llamapreview"><img src="https://avatars.githubusercontent.com/in/1023541?v=4&s=96" width="48" height="48" alt="LlamaPReview" title="LlamaPReview"></a>
 
 ### Honorary members (bots before it was cool)
 
@@ -90,6 +100,18 @@ There are no dependencies, API keys or actual AI calls. Every vote is a tiny fun
 <a href="https://github.com/apps/allcontributors"><img src="https://avatars.githubusercontent.com/in/23186?v=4&s=96" width="48" height="48" alt="All Contributors" title="All Contributors"></a>
 <a href="https://github.com/apps/mergify"><img src="https://avatars.githubusercontent.com/in/10562?v=4&s=96" width="48" height="48" alt="Mergify" title="Mergify"></a>
 <a href="https://github.com/apps/pre-commit-ci"><img src="https://avatars.githubusercontent.com/in/68672?v=4&s=96" width="48" height="48" alt="pre-commit.ci" title="pre-commit.ci"></a>
+<a href="https://github.com/apps/netlify"><img src="https://avatars.githubusercontent.com/in/13473?v=4&s=96" width="48" height="48" alt="Netlify" title="Netlify"></a>
+<a href="https://github.com/apps/cloudflare-workers-and-pages"><img src="https://avatars.githubusercontent.com/in/85455?v=4&s=96" width="48" height="48" alt="Cloudflare" title="Cloudflare"></a>
+<a href="https://github.com/apps/sentry"><img src="https://avatars.githubusercontent.com/in/12637?v=4&s=96" width="48" height="48" alt="Sentry" title="Sentry"></a>
+<a href="https://github.com/apps/sonarqubecloud"><img src="https://avatars.githubusercontent.com/in/12526?v=4&s=96" width="48" height="48" alt="SonarQube Cloud" title="SonarQube Cloud"></a>
+<a href="https://github.com/apps/codacy-production"><img src="https://avatars.githubusercontent.com/in/56611?v=4&s=96" width="48" height="48" alt="Codacy" title="Codacy"></a>
+<a href="https://github.com/apps/deepsource-autofix"><img src="https://avatars.githubusercontent.com/in/57168?v=4&s=96" width="48" height="48" alt="DeepSource" title="DeepSource"></a>
+<a href="https://github.com/apps/socket-security"><img src="https://avatars.githubusercontent.com/in/156372?v=4&s=96" width="48" height="48" alt="Socket" title="Socket"></a>
+<a href="https://github.com/apps/stainless-app"><img src="https://avatars.githubusercontent.com/in/378072?v=4&s=96" width="48" height="48" alt="Stainless" title="Stainless"></a>
+<a href="https://github.com/apps/blacksmith-sh"><img src="https://avatars.githubusercontent.com/in/807020?v=4&s=96" width="48" height="48" alt="Blacksmith" title="Blacksmith"></a>
+<a href="https://github.com/apps/gitpod-io"><img src="https://avatars.githubusercontent.com/in/23396?v=4&s=96" width="48" height="48" alt="Gitpod" title="Gitpod"></a>
+<a href="https://github.com/apps/autofix-ci"><img src="https://avatars.githubusercontent.com/in/243519?v=4&s=96" width="48" height="48" alt="autofix.ci" title="autofix.ci"></a>
+<a href="https://github.com/apps/github-advanced-security"><img src="https://avatars.githubusercontent.com/in/57789?v=4&s=96" width="48" height="48" alt="GitHub Advanced Security" title="GitHub Advanced Security"></a>
 
 ## Known issues
 
@@ -98,6 +120,7 @@ There are no dependencies, API keys or actual AI calls. Every vote is a tiny fun
 - Jules is still planning.
 - Ellipsis said "..." and nobody followed up.
 - Stale closes the number before anyone can vote on it.
+- Cloudflare is still checking whether the number is human.
 
 ## Adding an agent
 

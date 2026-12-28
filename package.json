@@ -2,7 +2,7 @@
   "name": "too-many-agents",
   "version": "1.0.0",
   "private": true,
-  "description": "64 bots vote on whether your number is even.",
+  "description": "86 bots vote on whether your number is even.",
   "type": "module",
   "main": "index.js",
   "bin": {

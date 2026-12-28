@@ -10,7 +10,7 @@ test("the committee somehow gets it right", async () => {
 
 test("every agent shows up and has something to say", async () => {
   const agents = await loadAgents();
-  assert.equal(agents.length, 65);
+  assert.equal(agents.length, 66);
   for (const agent of agents) {
     const { even, says } = agent.vote(7);
     assert.ok([true, false, null].includes(even), agent.name);
